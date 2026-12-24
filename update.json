@@ -1,16 +1,16 @@
 {
   "versionCode": 26,
-  "versionName": "1.0.25",
-  "apkUrl": "https://github.com/JOKERPADDY/NEXASTREAM2/releases/download/v1.0.25/app-debug.apk",
-  "r2ApkUrl": "https://dl.nexastream.app/releases/v1.0.25/nexastream-v1.0.25.apk",
+  "versionName": "1.0.26",
+  "apkUrl": "https://github.com/JOKERPADDY/NEXASTREAM2/releases/download/v1.0.26/app-debug.apk",
+  "r2ApkUrl": "https://dl.nexastream.app/releases/v1.0.26/nexastream-v1.0.26.apk",
   "websiteUrl": "https://nexastream-73801.web.app",
-  "apkSize": "54.81 MB",
-  "apkSizeBytes": 57470935,
-  "sha256": "66F6E30B8F3BC518F3524D0BA9DBEB205769690D99D5B424B33BB51FF29F16FB",
+  "apkSize": "55.49 MB",
+  "apkSizeBytes": 58187592,
+  "sha256": "534D079EA10CE0ED8EAC185097DCF96084F7F018B7BA34D386F01741155EF714",
   "minSdk": "Android 6.0 (API 23+)",
   "targetSdk": "Android 15 (API 35)",
   "releaseDate": "March 2026",
-  "changelog": "1. Performance & Stability Improvements: Updated backends for STREAMS provider and Live Sports resolver.\n2. In-App Updates & Delivery: Upgraded build target to v1.0.25.\n3. Bug Fixes & General Enhancements.\n\n🌐 Or download through our website: https://nexastream-73801.web.app\n💬 Join our Telegram: https://t.me/NEXASTREAM2",
+  "changelog": "1. Kingstone Movies Provider: Added full integration for Kingstone Movies with Home categories, Movies, TV Series, Search, and direct MP4 playback.\n2. Home UI Enhancements: Added Creative Swiper Hero Banner, New Releases, and Trending Now categories.\n3. Navigation & Stability Improvements: Upgraded build target to v1.0.26 (Code 26).\n\n🌐 Or download through our website: https://nexastream-73801.web.app\n💬 Join our Telegram: https://t.me/NEXASTREAM2",
   "forceUpdate": false,
   "supportTelegramUrl": "https://t.me/NEXASTREAM2"
 }
